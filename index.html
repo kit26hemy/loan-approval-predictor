@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Loan Approval Predictor</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>💰 AI Loan Approval Predictor</h1>
+      <p>Fill in your details to check if your loan is likely to be approved.</p>
+    </header>
+
+    <form id="predict-form">
+      <div class="row">
+        <div>
+          <label for="age">Age</label>
+          <input type="number" id="age" min="18" max="100" value="28" required />
+        </div>
+        <div>
+          <label for="employment">Employment</label>
+          <select id="employment">
+            <option value="salaried">Salaried</option>
+            <option value="business">Business / Self-employed</option>
+            <option value="none">Student / Not working</option>
+          </select>
+        </div>
+      </div>
+
+      <label for="income">Monthly Income (₹)</label>
+      <input type="number" id="income" min="1" value="40000" required />
+
+      <label for="credit">Credit Score (300 - 900)</label>
+      <input type="number" id="credit" min="300" max="900" value="720" required />
+
+      <label for="existing">Existing Monthly EMIs (₹)</label>
+      <input type="number" id="existing" min="0" value="0" required />
+
+      <div class="row">
+        <div>
+          <label for="amount">Loan Amount (₹)</label>
+          <input type="number" id="amount" min="1000" value="500000" required />
+        </div>
+        <div>
+          <label for="years">Loan Tenure (years)</label>
+          <input type="number" id="years" min="1" max="30" value="5" required />
+        </div>
+      </div>
+
+      <button type="submit">Check Approval</button>
+    </form>
+
+    <div id="result" class="result hidden">
+      <h2 id="result-label"></h2>
+      <div class="bar-bg"><div id="bar" class="bar"></div></div>
+      <p id="result-score"></p>
+      <p id="result-emi"></p>
+      <ul id="result-reasons"></ul>
+    </div>
+
+    <footer>
+      <small>Demo project for learning only. Real banks use many more checks. This is not financial advice.</small>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

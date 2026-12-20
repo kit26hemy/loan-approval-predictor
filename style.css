@@ -1,0 +1,146 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg, #d9f2e3, #f2fbf6);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 16px;
+}
+
+.container {
+  width: 100%;
+  max-width: 540px;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  overflow: hidden;
+}
+
+header {
+  background: #1f8a4c;
+  color: white;
+  padding: 18px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 22px;
+  margin-bottom: 4px;
+}
+
+header p {
+  font-size: 14px;
+  opacity: 0.95;
+}
+
+form {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.row {
+  display: flex;
+  gap: 12px;
+}
+
+.row > div {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+label {
+  font-size: 14px;
+  font-weight: bold;
+  color: #444;
+  margin-top: 6px;
+}
+
+input[type="number"],
+select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  width: 100%;
+}
+
+button {
+  margin-top: 14px;
+  background: #1f8a4c;
+  color: white;
+  border: none;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #166b3a;
+}
+
+.result {
+  margin: 0 18px 18px;
+  padding: 16px;
+  border-radius: 10px;
+  background: #f7f7f7;
+  text-align: center;
+}
+
+.result h2 {
+  margin-bottom: 10px;
+}
+
+.result p {
+  margin-top: 8px;
+  font-size: 14px;
+  color: #444;
+}
+
+.result ul {
+  margin-top: 10px;
+  text-align: left;
+  font-size: 14px;
+  color: #444;
+  padding-left: 20px;
+}
+
+.result li {
+  margin-bottom: 4px;
+}
+
+.bar-bg {
+  height: 16px;
+  background: #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.bar {
+  height: 100%;
+  width: 0;
+  border-radius: 10px;
+  transition: width 0.6s;
+}
+
+.hidden {
+  display: none;
+}
+
+footer {
+  text-align: center;
+  padding: 8px;
+  color: #777;
+  background: #fafafa;
+}
